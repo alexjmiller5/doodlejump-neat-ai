@@ -1,3 +1,8 @@
+# Project: DoodleJump-NEAT-AI
+# Email: <email-1> and <email-2>
+# File description (neat_doodler_5_inputs.py): 
+#    this file implemented input option 3 mentioned in the paper we attached to this project.
+
 import os
 import neat
 

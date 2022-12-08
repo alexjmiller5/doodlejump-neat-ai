@@ -1,7 +1,7 @@
 # Project: DoodleJump-NEAT-AI
 # Email: <email-1> and <email-2>
-# File description (main.py): implements main
-# functionality of the DoodleJump game using pygame
+# File description (random_doodler.py): random moves to play doodle jump
+# This also serves as the skeleton code for the game NEAT-AI will play.
 
 import pygame as pg
 from Doodler import Doodler
@@ -37,7 +37,7 @@ plat_width = temp_plat.width
 plat_height = temp_plat.height
 
 # NEAT variables
-GENERATION_SIZE = 20
+GENERATION_SIZE = 50
 
 # initialize object lists
 platforms = []
